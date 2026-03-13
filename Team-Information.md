@@ -28,7 +28,7 @@
 | 6366059587
 |-
 | 4
-| Darshan Pujari
+| Darshankumar Pujari
 | 455
 | 01FE25BCS277
 | 01fe25bcs277@kltech.ac.in
