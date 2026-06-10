@@ -6,3 +6,7 @@
 <img width="1536" height="729" alt="image" src="https://github.com/user-attachments/assets/6381077c-953e-41f0-b28e-7f666cc421e7" />
 
 <img width="1536" height="723" alt="image" src="https://github.com/user-attachments/assets/da7c6f6f-9c2c-4984-83fe-6b11a64cbb43" />
+
+# CIRCUIT DIAGRAM
+
+<img width="1536" height="723" alt="image" src="https://github.com/user-attachments/assets/bb4a127a-6ae8-4508-a551-9c649a4448b3" />
