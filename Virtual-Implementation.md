@@ -9,4 +9,4 @@
 
 # CIRCUIT DIAGRAM
 
-<img width="1536" height="723" alt="image" src="https://github.com/user-attachments/assets/bb4a127a-6ae8-4508-a551-9c649a4448b3" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2b7d2b0b-5dd1-4ae6-934a-2331f5448522" />
