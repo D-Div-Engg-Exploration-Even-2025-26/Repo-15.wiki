@@ -1,4 +1,4 @@
-![alt](url)<html>
+<html>
 <body>
 
 <h1>07 PHYSICAL IMPLEMENTATION</h1>
