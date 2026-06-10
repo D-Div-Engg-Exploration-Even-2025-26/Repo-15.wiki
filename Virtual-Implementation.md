@@ -1,2 +1,8 @@
 # Images of 3D Model
 <img width="216" height="49" alt="image" src="https://github.com/user-attachments/assets/6c7f4d05-d2b8-4daf-9310-a1e2d42b99c0" />
+
+<img width="1536" height="734" alt="image" src="https://github.com/user-attachments/assets/acf8ca56-3358-434d-8f51-6b408d0179e6" />
+
+<img width="1536" height="729" alt="image" src="https://github.com/user-attachments/assets/6381077c-953e-41f0-b28e-7f666cc421e7" />
+
+<img width="1536" height="723" alt="image" src="https://github.com/user-attachments/assets/da7c6f6f-9c2c-4984-83fe-6b11a64cbb43" />
